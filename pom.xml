@@ -85,7 +85,7 @@
     <repository>
       <id>github</id>
       <name>GitHub Packages</name>
-      <url>https://maven.pkg.github.com/relinggaa/Basic-Java-Maven-main</url>
+      <url>https://maven.pkg.github.com/ariqhisyam/Backup-MKPL1</url>
     </repository>
   </distributionManagement>
 </project>
